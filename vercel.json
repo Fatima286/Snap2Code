@@ -13,7 +13,7 @@
         {
             "source": "/upload",
             "destination": {
-                "service": "app"
+                "service": "main"
             }
         },
         {
